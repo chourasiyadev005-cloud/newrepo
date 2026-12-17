@@ -1,0 +1,11 @@
+h1{
+    color: red;
+}
+h2{
+    color : blue;
+}
+h3{
+    color : yellow;
+    font: 400;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
